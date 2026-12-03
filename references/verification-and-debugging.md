@@ -23,9 +23,8 @@ Untuk bug membandel:
 
 Jangan menebak-nebak dengan banyak perubahan sekaligus.
 
-## Cross-Session Handoff (`docs/HANDOFF.md`)
-Bila konteks sesi mulai panjang, atau user berpindah antara Claude Code dan Antigravity, buat/perbarui `docs/HANDOFF.md`:
-- status milestone,
-- keputusan arsitektur terakhir,
-- daftar file yang berubah,
-- **1 langkah konkret berikutnya**.
+## Memori Lintas Sesi & Handoff
+Fase: konteks mulai panjang, akhir milestone/sesi, atau pindah antara Claude Code dan Antigravity.
+- **Jalur utama: `ingatindong` (XERJ).** Simpan ke namespace proyek (`xerj_memory_store`, `dedup:true`): status milestone, keputusan arsitektur terakhir, **1 langkah konkret berikutnya**. Awal sesi: recall dulu.
+- **Fallback taktis: `docs/HANDOFF.md` per repo**, hanya bila XERJ mati atau penulisan ditolak (mis. disk penuh), atau tool tujuan tidak punya XERJ. Isi: status milestone, keputusan arsitektur terakhir, daftar file yang berubah, 1 langkah konkret berikutnya.
+- `docs/GLOSSARY.md` dan `docs/PLAN.md` tetap di repo (bukan memori agen).

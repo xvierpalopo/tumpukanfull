@@ -1,17 +1,17 @@
-# tumpukanfull v1.0
+# tumpukanfull v1.1
 
 Skill global untuk perencanaan full-stack, arsitektur, backend, debugging, dan orkestrasi milestone. Satu sumber, dipakai bersama oleh **Antigravity** dan **Claude Code**.
 
 ## Struktur
 ```
 tumpukanfull/
-├── SKILL.md                              # entry point (< 90 baris)
+├── SKILL.md                              # entry point (± 50 baris)
 ├── README.md
 ├── .gitignore
 └── references/
     ├── grilling-and-planning.md          # triage, grilling, GLOSSARY/PLAN, contract-first
     ├── architecture-and-execution.md     # deep modules, TDD, security, delegasi skill
-    └── verification-and-debugging.md     # checkpoint, debugging loop, HANDOFF
+    └── verification-and-debugging.md     # checkpoint, debugging loop, memori (ingatindong) & HANDOFF fallback
 ```
 
 ## Sinkronisasi Antigravity ↔ Claude Code
@@ -33,5 +33,7 @@ ln -sfn ~/.gemini/config/skills/tumpukanfull ~/.claude/skills/tumpukanfull
 ```
 
 ## Kolaborasi dengan skill lain
-- UI/visual → `akhirdepan`
-- React/Next.js/Vercel → `vercel-react-best-practices`, `vercel-composition-patterns`, `vercel-optimize`, `deploy-to-vercel`
+Peta routing hanya ada di bagian Anti-Collision `SKILL.md` (`akhirdepan`, `visualkan`, `ingatindong`, `manusiakan`, skill Vercel); tidak diduplikasi di sini.
+
+## Changelog
+- **v1.1:** dedup blok `ponytail` dan Anti-Collision (satu peta routing di `SKILL.md`); `ingatindong` (XERJ) jadi memori lintas sesi dan riset codebase, `docs/HANDOFF.md` jadi fallback; hook `manusiakan` untuk README/docs; catatan jumlah baris diperbaiki.

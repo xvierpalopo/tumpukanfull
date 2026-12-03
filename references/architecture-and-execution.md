@@ -16,15 +16,5 @@ Fase: saat mendesain modul dan menulis kode.
 - Jangan pernah membocorkan secret/env ke client bundle atau git. Hanya variabel yang memang publik yang boleh berprefiks publik (mis. `NEXT_PUBLIC_`). `.env*` masuk `.gitignore`.
 - Terapkan pengecekan auth/RLS di **setiap endpoint yang mengubah data**, bukan hanya di UI.
 
-## Anti-Collision & Kolaborasi Skill
-`tumpukanfull` **tidak** mengatur art direction, font, copywriting, animasi, atau FigCraft.
-
-| Situasi | Delegasikan ke |
-|---|---|
-| Milestone menyentuh lapisan antarmuka/halaman web | `akhirdepan` — sertakan kontrak tipe/API yang sudah terkunci |
-| React/Next.js: performa server, data fetching, bundle | `vercel-react-best-practices` |
-| Komponen reusable kompleks (compound, API komponen) | `vercel-composition-patterns` |
-| Audit biaya/caching di Vercel | `vercel-optimize` |
-| Rilis/deploy | `deploy-to-vercel` |
-
-Skill tujuan memegang keputusan di domainnya; `tumpukanfull` tidak menimpanya.
+## Delegasi Skill
+`tumpukanfull` tidak mengatur art direction, font, copywriting UI, animasi, atau FigCraft. Peta routing lengkap (`akhirdepan`, `visualkan`, `ingatindong`, `manusiakan`, skill Vercel) hanya ada di Anti-Collision `SKILL.md`; skill tujuan memegang keputusan di domainnya.

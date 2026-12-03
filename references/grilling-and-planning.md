@@ -4,6 +4,8 @@ Fase: sebelum menulis kode. Pilih mode dulu (auto-triage), jangan over-engineer 
 
 ## Auto-Triage
 
+**Sebelum grilling (kedua mode):** riset lewat `ingatindong` (recall memori proyek, `xerj_def`/`xerj_references`/`xerj_search`); baru tanya user hal yang tetap tak terjawab.
+
 ### Mode Ringkas — fitur kecil / bugfix / refactor
 1. **Grilling cepat, 1 putaran:** maksimal 3–5 pertanyaan tajam, hanya untuk menutup asumsi berbahaya (data hilang, auth, perubahan perilaku publik). Jangan tanya hal yang bisa dibaca dari kode.
 2. **Rencana 4–6 baris di chat.** Tanpa file dokumen.
@@ -17,6 +19,7 @@ Fase: sebelum menulis kode. Pilih mode dulu (auto-triage), jangan over-engineer 
    - `docs/GLOSSARY.md` — istilah domain (satu istilah = satu arti) supaya nama variabel, file, tabel, dan chat konsisten dan hemat token.
    - `docs/PLAN.md` — daftar Milestone berbentuk **Tracer-Bullet Vertical Slices**: tiap milestone menembus tipis dari **DB → API → UI** dan bisa didemokan sendiri. Bukan layer-per-layer (semua DB dulu, lalu semua API).
 4. Eksekusi per milestone; gate verifikasi di akhir tiap milestone.
+5. **Prosa untuk manusia** (`README.md`, docs pengguna): lewat skill `manusiakan` bila aktif; `GLOSSARY.md`/`PLAN.md` tetap ringkas dan teknis.
 
 ## Contract-First Rule
 

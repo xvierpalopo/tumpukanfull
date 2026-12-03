@@ -3,19 +3,17 @@ name: tumpukanfull
 description: Use for full-stack planning, architecture, backend/API/database design, debugging, and milestone orchestration — new apps, cross-layer features, bugfixes, refactors, contract-first (schema/API/types) work, TDD decisions, verification checkpoints, and session handoff. Not for pure visual redesign, art direction, typography, copy, or animation (use akhirdepan). Works in Claude Code and Antigravity.
 ---
 
-# tumpukanfull (v1.0)
+# tumpukanfull (v1.1)
 
 Skill full-stack: rencana → kontrak → eksekusi → verifikasi. Hemat token, tanpa seremoni.
 
 ## Prinsip `ponytail` (selalu aktif)
-- Perubahan kode sekecil mungkin yang menyelesaikan masalah secara utuh.
-- YAGNI: jangan menambah fitur, opsi, abstraksi, atau dependency yang tidak diminta.
-- Reuse yang sudah ada (helper, pola, library terpasang) sebelum menulis baru.
-- Balasan padat, sekali baca. Akhiri dengan 1–2 baris: apa yang dilewati / risiko.
+- Ikuti mode `ponytail` (skill/plugin): perubahan terkecil yang utuh, YAGNI, reuse dulu, balasan padat; akhiri 1–2 baris: apa yang dilewati / risiko.
 
 ## Langkah 0 — Auto-Triage
+- **Riset dulu, tanya belakangan:** recall memori proyek dan cari kode lewat `ingatindong` (XERJ) sebelum bertanya ke user.
 - **Mode Ringkas** (fitur kecil, bugfix, refactor): 3–5 pertanyaan tajam maks → rencana 4–6 baris → eksekusi → 1 verifikasi akhir.
-- **Mode Arsitektur Penuh** (app baru, fitur lintas layer): grilling maks 2 putaran → Anti-Assumption Playback → `docs/GLOSSARY.md` + `docs/PLAN.md` (milestone vertical slice DB → API → UI).
+- **Mode Arsitektur Penuh** (app baru, fitur lintas layer): grilling maks 2 putaran → Anti-Assumption Playback → `docs/GLOSSARY.md` + `docs/PLAN.md` (milestone vertical slice DB → API → UI). Prosa `README.md`/docs pengguna → skill `manusiakan` (bila aktif).
 - Ragu? Mulai dari Mode Ringkas; naik hanya jika menyentuh banyak layer.
 
 ## Aturan Inti
@@ -32,12 +30,15 @@ Skill full-stack: rencana → kontrak → eksekusi → verifikasi. Hemat token, 
 |---|---|
 | Grilling, triage, `GLOSSARY.md`, `PLAN.md`, kontrak | `references/grilling-and-planning.md` |
 | Desain modul, TDD, security, delegasi skill | `references/architecture-and-execution.md` |
-| Checkpoint milestone, debugging, `HANDOFF.md` | `references/verification-and-debugging.md` |
+| Checkpoint milestone, debugging, memori lintas sesi & handoff | `references/verification-and-debugging.md` |
 
 Baca hanya file untuk fase saat ini; jangan memuat ketiganya sekaligus.
 
-## Anti-Collision (tegas)
-- **`akhirdepan`** memiliki semua urusan visual: art direction, font, copy, animasi, FigCraft, desain halaman. Saat milestone menyentuh UI/halaman web, serahkan lapisan UI ke `akhirdepan` beserta kontrak tipe/API yang sudah terkunci. Jangan menimpa aturannya.
+## Anti-Collision (tegas) — satu-satunya peta routing
+- **`akhirdepan`** memiliki semua urusan visual: art direction, font, copy UI, animasi, FigCraft, desain halaman. Saat milestone menyentuh UI/halaman web, serahkan lapisan UI ke `akhirdepan` beserta kontrak tipe/API yang sudah terkunci. Jangan menimpa aturannya. Design system proyek (`CLAUDE.md`/`AGENTS.md`) menang atas keduanya.
+- **`visualkan`** — aset 3D/visual/media (dipanggil lewat `akhirdepan`).
+- **`ingatindong`** — memori lintas sesi/proyek dan riset codebase via XERJ. `docs/GLOSSARY.md` & `docs/PLAN.md` tetap di repo; `docs/HANDOFF.md` hanya fallback.
+- **`manusiakan`** — prosa `README.md`/docs pengguna dan teks yang terdengar seperti AI.
 - **`vercel-react-best-practices`** — performa server/fetching React/Next.js.
 - **`vercel-composition-patterns`** — komponen reusable kompleks.
 - **`vercel-optimize`** — audit biaya/caching Vercel.
